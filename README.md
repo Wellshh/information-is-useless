@@ -1,6 +1,8 @@
 # When Is Information Useless?
 
-Reproduction code for Junyan Bai's *When Is Information Useless? Decision Value and Rate–Distortion in Model Portfolio Selection*, report v2.1. The experiments compare binary symmetric, binary erasure, and optimized channels on 388 matched task-batch pairs from five benchmark panels.
+> This work grew out of a subproblem in my research on electronic design automation (EDA) and combinatorial optimization. For my final Open Question project in SUSTech's EE411 (Information Theory and Coding), taught by Professor Wang Rui, I abstracted it into a question about how information affects portfolio selection. [Course syllabus](https://mirrors.sustech.edu.cn/courses/syllabus/html/EE411.html)
+
+Reproduction code for Junyan Bai's *When Is Information Useless? Decision Value and Rate–Distortion in Model Portfolio Selection*, report v2.1. The experiments compare binary symmetric, binary erasure, and optimized channels on 388 matched task-batch pairs from five benchmark panels. [Report PDF](https://github.com/Wellshh/information-is-useless/releases/download/v2.1/Information-Theory-Report-v2.1.pdf)
 
 ## Reproduce the experiments
 
