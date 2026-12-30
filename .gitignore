@@ -1,0 +1,4 @@
+/results/
+/lean/.lake/
+__pycache__/
+.DS_Store
