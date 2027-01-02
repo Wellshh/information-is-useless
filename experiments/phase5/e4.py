@@ -1,4 +1,4 @@
-"""Run the E4 sensitivity analysis using E0–E3 results."""
+"""Run follow-up checks: raw coverage, multi-rate sweep, biased priors, and MBPP dedup."""
 import csv
 import json
 import sys

@@ -1,4 +1,4 @@
-"""E0. Exact reconstruction from rows, with no dependence on archived optimizers."""
+"""Load task matrices and rebuild exact coverage counts for each matched batch pair."""
 import csv
 import hashlib
 import json

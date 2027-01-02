@@ -1,4 +1,4 @@
-"""Build a fresh E0-E3 run under the chosen directory, without changing inputs."""
+"""Run the main empirical experiments and write outputs to a new directory."""
 import argparse
 from pathlib import Path
 from fractions import Fraction as Q
@@ -66,7 +66,7 @@ def e3(out,pairs,controls):
     save(out,'reduction.csv',checks)
     save(out,'curves.csv',curves)
     dump(out,'proofs.jsonl',proofs)
-    print('E3:',len(half),'half-bit pairs,',len(curves),'case points, max width',
+    print('Frontiers:',len(half),'half-bit pairs,',len(curves),'case points, max width',
           max(x['width'] for x in half+curves),'unresolved',
           sum(1-x['resolved'] for x in half+curves+checks),flush=True)
     check(all(x['resolved'] for x in half+curves+checks),'check unresolved frontier records')
@@ -79,8 +79,8 @@ def main():
     out=args.output
     out.mkdir(parents=True,exist_ok=False)
     pairs=cases(args.root,out)
-    check(pairs==load(out),'E0 round trip')
-    print('E0: 388 pairs, 27160 actions, 54320 state counts',flush=True)
+    check(pairs==load(out),'coverage round trip')
+    print('Inputs: 388 pairs, 27160 actions, 54320 state counts',flush=True)
     controls=e1(out)
     d=e2(out,pairs)
     check(not any(x['unresolved'] for x in d),'check unresolved roots')

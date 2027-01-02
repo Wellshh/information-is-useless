@@ -1,6 +1,5 @@
-"""Vector plates for a 7.05-inch measure (v2.1).
-Upper row shows normalized gain, lower row isolates the sign of the BSC-BEC gap.
-Each lower scale is local. All coordinates come from saved curves or exact envelopes."""
+"""Generate standalone TikZ figures for the MBPP cases and prior-sensitivity curves.
+Upper row shows normalized gain; lower row shows BSC minus BEC on a local scale."""
 import json
 import sys
 from pathlib import Path

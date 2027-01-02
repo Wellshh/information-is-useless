@@ -1,4 +1,4 @@
-"""E1: raw product distribution and independent analytic controls."""
+"""Analytic checks for the parity family and the three-reversal example."""
 from inputs import ACT,LOW,check
 from geometry import Q,H,entropy,geometry,at,value
 from crossings import analyze

@@ -1,6 +1,6 @@
 import InfoAudit.Posterior
 
-/- T3. Scalar channel identities and segment geometry. -/
+/- Scalar channel identities and segment geometry. -/
 noncomputable section
 open Set
 namespace InfoAudit

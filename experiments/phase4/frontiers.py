@@ -1,5 +1,6 @@
-"""E3. Dimensionless b=beta*C, information in bits and BA objective in nats.
-The floating search only proposes supports and prices. Verification uses bounds.I.
+"""Compute symmetric and unrestricted rate-distortion frontiers with dual bounds.
+Uses dimensionless b=beta*C (information in bits, BA objective in nats).
+The floating search only proposes supports and prices; bounds come from bounds.I.
 """
 from math import exp, log, log1p, fsum
 from itertools import combinations

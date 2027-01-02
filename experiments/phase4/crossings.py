@@ -1,4 +1,4 @@
-"""E2. A certified tangent test works even when the stationary point is irrational."""
+"""Isolate all interior BSC/BEC crossings using interval arithmetic and tangent checks."""
 from geometry import Q,H,value,geometry,entropy
 from inputs import check, ACT
 from bounds import I,dec,h,LN,D

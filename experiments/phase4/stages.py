@@ -1,4 +1,4 @@
-"""Output schema and E0-E2 sequence. Run through run.py for full validation."""
+"""Helpers for saving outputs and running the main threshold/crossing pipeline."""
 from inputs import csv,json,check,cases,Q,ACT
 from controls import three_check,control
 from crossings import analyze
@@ -32,7 +32,7 @@ def e1(out):
         controls[g]=v
     save(out,'parity.csv',rows)
     dump(out,'control_roots.jsonl',details)
-    print('E1: 41 parity controls and three-reversal check passed',flush=True)
+    print('Parity controls (41) and three-reversal check passed',flush=True)
     return controls
 
 def e2(out,pairs):
@@ -43,5 +43,5 @@ def e2(out,pairs):
         details.append(d)
     save(out,'thresholds.csv',rows)
     dump(out,'roots.jsonl',details)
-    print('E2:',len(rows),'pairs, unresolved segments:',sum(r['unresolved'] for r in rows),flush=True)
+    print('Crossings:',len(rows),'pairs, unresolved segments:',sum(r['unresolved'] for r in rows),flush=True)
     return details

@@ -1,5 +1,5 @@
-"""Outward decimal intervals. Decimal.ln and exp round correctly to nearest.
-Use one neighboring representable number on both sides, including for conversion."""
+"""Outward decimal intervals with one-step padding around Decimal operations.
+Decimal.ln and exp are faithfully rounded (< 1 ulp), so padding keeps bounds outward."""
 from decimal import Decimal as D, getcontext, ROUND_HALF_EVEN
 from fractions import Fraction as Q
 

@@ -1,4 +1,4 @@
-"""Generate panel, half-bit, multi-budget summaries and LaTeX row files (v2.1)."""
+"""Aggregate experiment results into CSV summaries and LaTeX table rows."""
 import sys
 from collections import Counter
 from fractions import Fraction as Q

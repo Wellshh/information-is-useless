@@ -10,7 +10,7 @@ import Mathlib.Tactic.Ring
 import Mathlib.Tactic.FunProp
 import Mathlib.Tactic.Choose
 
-/- T1 and T2. Finite alphabets. The posterior is explicit, including possible zero masses. -/
+/- Finite alphabets. The posterior is explicit, including possible zero masses. -/
 noncomputable section
 namespace InfoAudit
 open Finset

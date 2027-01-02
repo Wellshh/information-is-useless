@@ -1,6 +1,6 @@
 import InfoAudit.Channels
 
-/- T4. Projection counts, payoff reduction, thresholds and asymmetric constructions. -/
+/- Projection counts, payoff reduction, thresholds and asymmetric constructions. -/
 noncomputable section
 namespace InfoAudit
 open Set
